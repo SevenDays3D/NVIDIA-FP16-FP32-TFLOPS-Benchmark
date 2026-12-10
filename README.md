@@ -5,12 +5,14 @@
 
 *В отличие от синтетических тестов с кратковременными пиковыми нагрузками, бенчмарк обеспечивает продолжительную вычислительную нагрузку, одновременно отслеживая телеметрию видеокарты в реальном времени: частоту GPU, напряжение ядра, температуру и потребляемую мощность всей платы.*
 ---
-1. Создайте папку в нужном вам месте с именем TensorBench, положите туда файл GPU_Benchmark_180s.c.u.t.w.exe
+1. Создайте папку в нужном вам месте с именем TensorBench, положите туда 'ТРИ' файла: 
+ cublas64_12.dll 
+ cublasLt64_12.dll 
+ GPU_Benchmark_180s.c.u.t.w.exe 
 
-2. Скачайте архив cuBLAS.and.cuDNN_CUDA12_win_v3.7z и распакуйте содержимое в папку TensorBench рядом с файлом GPU_Benchmark_180s.c.u.t.w.exe
-- Прямая ссылка на архив: https://github.com/Purfview/whisper-standalone-win/releases/download/libs/cuBLAS.and.cuDNN_CUDA12_win_v3.7z
+2. Запустите файл GPU_Benchmark_180s.c.u.t.w.exe
 
-3. Запустите файл GPU_Benchmark_180s.c.u.t.w.exe
+- Эти два файла .dll взяты с архива cuBLAS.and.cuDNN_CUDA12_win_v3.7z который можно скачать по ссылке: https://github.com/Purfview/whisper-standalone-win/releases/download/libs/cuBLAS.and.cuDNN_CUDA12_win_v3.7z
 
 ## Note: 180s.c.u.t.w расшифровка названия:
 - 180 продолжительность,
